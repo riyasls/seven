@@ -1,0 +1,9 @@
+read_verilog rtl/defines.v
+read_verilog rtl/user_defines.v
+read_verilog rtl/seven_segment_seconds.v
+read_verilog rtl/user_proj_example.v 
+read_verilog rtl/user_project_wrapper.v
+hierarchy -top user_project_wrapper
+synth -top user_project_wrapper -flatten
+write_verilog gl/seven_segment_seconds_synth.v
+
